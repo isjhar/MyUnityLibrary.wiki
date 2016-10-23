@@ -7,3 +7,5 @@ Repo ini berisi code fitur-fitur yang biasa saya gunakan dalam membuat game di u
 * Drag And Drop
 * Shuffle
 * [Tile Canvas](https://github.com/isjhar/MyUnityLibrary/wiki/Tile-Canvas)
+
+Pertanyaan, kritik, atau saran bisa dikirim ke email : isjhar@gmail.com
