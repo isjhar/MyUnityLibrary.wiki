@@ -1,4 +1,4 @@
-Tile Canvas adalah library yang dapat membantu dalam menggambar tile pada game berbasiskan tile.
+Tile Canvas adalah library yang dapat membantu dalam menggambar tile pada game berbasiskan tile di Unity.
 
 ![](https://lh6.googleusercontent.com/b6MuQcBRXb2hAd3pgxuIbqkam8TL44UxK75j_OASZDRV2CgBSLN578XEiZBv3kipfzYclPUSfFgQM6Y=w1920-h925)
 
@@ -18,6 +18,13 @@ Berikut penjelasan penggunaannya :
 5. Lihat cell yang terbentuk di Scene Window.  
 ![](https://lh4.googleusercontent.com/t5sLzZM9pNEgTDgHUth-sbXMqIwAXuiyEqawuRZ90uz2l_YLeQKNDs1P9veathY--Pfex2hDeR5i0os=w1920-h925)  
 
-# Konfigurasi Spire
+# Konfigurasi Sprite
+1. Asset sprite yang bisa digunakan harus memiliki lebar dan tinggi yang sama.  
+![](https://lh6.googleusercontent.com/7Qbsn1ZcI-eCxLjLC7aYEoAOtem5gDOkYCCV0Zh67EhBPQtmXBV-flib2cYllJyoRlfbEioEiVl3cZI=w1920-h925)  
+2. Klik Asset sprite yang ada digunakan untuk digambar di “Tile Canvas”.
+3. Lihat **Inspector Window**, ubah value field “Pixel Per Unit” sesuai dengan lebar/tinggi asset sprite. Contoh pada gambar lebar/tinggi sprite = 16.  
+![](https://lh3.googleusercontent.com/F-O7iGEmaUb9kllA7sXTppGKrwop_NMXcjPh9x5-GT-8RVKOlhJDcJmocIVCthXOuwmXqBlCMeIWdcw=w1920-h925)  
+4. Klik Apply.  
+
 # Menggambar Tile
 # Menghapus Tile
