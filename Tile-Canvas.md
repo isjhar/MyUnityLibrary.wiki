@@ -27,4 +27,24 @@ Berikut penjelasan penggunaannya :
 4. Klik Apply.  
 
 # Menggambar Tile
+1. Buat “Tile Canvas”.  
+2. Konfigurasi Sprite yang akan digambar pada “Tile Canvas”.  
+3. Set sprite yang sudah dikonfigurasi pada field “Selected Sprite”.  
+![](https://lh6.googleusercontent.com/wRlNXDCxHBjDMucjsma0Y5uWP5a_DaAIF0kmXE0n21JDb852Lzb4X6P_69_N1S5Ik-Rk983p82zIsuw=w1920-h925)  
+4. Set Draw Mode “Draw”.  
+![](https://lh5.googleusercontent.com/tCdQS5h77ahMe8r7c56tbmi15hgHmAjZpVsQlNp2yrst4kUxLFFsx_02AYyQDhYolbwx4ohPcBrTKQg=w1920-h925)  
+5. Klik **Game Object** “Tile Canvas”.  
+6. Lihat **Scene Window**.  
+7. Klik kiri pada cell yang mau digambari tile pada “Tile Canvas”.  
+![](https://lh6.googleusercontent.com/dzcZtwLVYwehDLAjfA6Uz3EimjYaLOuGJAucjfIIjhSHF0Zk5VU-24-4G3dPu3Ey--ox6jvAUBNwPAw=w1920-h925)  
+![](https://lh6.googleusercontent.com/yqDZ1OFplZrOZY4f5KBYb0m1QX2qPYVE_RkgxeO3I2-55kyqVBifK4NvX3yAvKQwyUMZ_dWtUIwn7dQ=w1920-h925)  
+
 # Menghapus Tile
+1. Klik **Game Object** “Tile Canvas”.  
+2. Klik Draw Mode “Erase”.  
+![](https://lh5.googleusercontent.com/hDaOYNS2Z3ykR01TPkgJS0G5Wws11p5QijL0pJqpf8Rhn8sVcO5DjmymuzqyBV_4Mya8aBflhOrYO_c=w1920-h925)  
+3. Lihat **Scene Window**.  
+![](https://lh6.googleusercontent.com/cwmhjunOM-WoREzrxXERLC1C_Fd7bDSX0dhYk5jBlCHGX8hkZRcncqivGrFc28jGayqGc6_aIR89ujo=w1920-h925)  
+4. Klik kiri pada cell yang ingin dihapus tile-nya pada “Tile Canvas”.  
+![](https://lh4.googleusercontent.com/-Ad8mh9L49I6OsmZVnVJnUeobG_WaiPNF5OdhpIqD0sdVcnErauN9h3GpUGv9iz2peEXwp3WH8B0RSA=w1920-h925)
+
