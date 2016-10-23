@@ -7,6 +7,12 @@ Package dapat diunduh disini : [TileCanvas.unitypackage](https://drive.google.co
 Berikut penjelasan penggunaannya : 
 
 # Membuat Tile Canvas
+1. Pada **Hierarchy Window** klik “Create > 2D Object > Tile Canvas”.
+2. Rename **Game Object** “Tile Canvas” jika perlu.
+3. Definisikan jumlah baris dan kolom “Tile Canvas” pada field “Row” dan “Column” berturut-turut.
+4. Klik “Apply Changed”.
+5. Lihat cell yang terbentuk di Scene Window.
+
 # Konfigurasi Spire
 # Menggambar Tile
 # Menghapus Tile
